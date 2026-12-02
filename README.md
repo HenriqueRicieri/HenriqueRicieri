@@ -17,23 +17,23 @@ Before QA I spent a little over a year in support at the same company, reproduci
 
 ## Projects
 
-### [HytaleQA](https://github.com/HenriqueRicieri/HytaleQA)
-
-C# / .NET 10 · Avalonia UI · Python · GitHub Actions · GitLab CI
-
-Static validator, dedicated server log analyzer, and desktop workbench for Hytale asset packs and server configs. Checks `manifest.json`, `Server/` JSON cross-references, case-sensitive `Common/` paths (catching Linux server failures on Windows), PNG/OGG headers, and world save settings. Parses plain or gzipped `latest.log` files into deduplicated error clusters and Markdown bug reports, includes a headless Avalonia GUI E2E harness, a Python run-over-run diff and HTML trend dashboard, a reusable GitHub Action, and a 2,300+ file CI scale gate.
-
-### [mc-server-qa-harness](https://github.com/HenriqueRicieri/mc-server-qa-harness)
-
-TypeScript · Mineflayer · PaperMC · Docker · GitHub Actions
-
-Automated multiplayer gameplay regression and load testing against a live PaperMC 1.21.4 server in Docker. Resets a flat sky arena over RCON, connects simulated players to verify roster sync, chat broadcast, block placement/digging chunk sync, inventory persistence across teleports, and permission boundaries, then runs an 8-bot plus 40-NPC stress test sampling real `/tps` and `/mspt` metrics in CI.
-
 ### [LabelForge](https://github.com/HenriqueRicieri/LabelForge)
 
 C# / .NET 10 · Avalonia UI · MIT
 
 Desktop application to design Zebra labels on a canvas and generate ZPL, paired with a live viewer that renders ZPL offline. Supports millimeter rulers, alignment guides, snapping, groups, undo/redo, barcodes, QR/Data Matrix/PDF417, image dithering, a catalog of 797 Zebra media specs, exact-size PNG/PDF export, and printing over TCP 9100 or the Windows spooler. Over 1,000 automated tests run in CI on every push, including a headless E2E harness (`tools/LabelForge.E2E`) that drives the real UI with simulated pointer input, captures screenshots in both themes, and fails builds by exit code.
+
+### [HytaleQA](https://github.com/HenriqueRicieri/HytaleQA)
+
+C# / .NET 10 · Avalonia UI · Python · GitHub Actions · GitLab CI
+
+Static validator, server/client log analyzer, and desktop workbench for Hytale asset packs and servers. Validated against local Hytale Early Access builds: parses 4.26 MB client NLog files in 84 ms, collapses 1,086 real server `SEVERE` entries into 101 clusters with tick-overrun diagnostics, and checks case-sensitive `Common/` paths alongside real `permissions.json`, `ResourceTypeId` recipes, and polymorphic `Container` drop schemas. Includes a headless Avalonia GUI E2E harness, a Python run-over-run diff and HTML trend dashboard, a reusable GitHub Action, and a 2,300+ file CI scale gate.
+
+### [mc-server-qa-harness](https://github.com/HenriqueRicieri/mc-server-qa-harness)
+
+TypeScript · Mineflayer · PaperMC · Docker · GitHub Actions
+
+Automated multiplayer gameplay regression and load testing against a live PaperMC 1.21.4 server in Docker. Resets a deterministic sky arena over RCON and connects simulated players across 7 checks (roster sync, chat broadcast, block placement/digging chunk sync, teleport and disconnect/reconnect state persistence, and permission boundaries), backed by a `FAULT_INJECT=permission` negative CI gate proving the suite fails on real regressions, plus an 8-bot and 40-NPC stress test sampling real `/tps` and `/mspt` metrics in CI.
 
 ### [playwright-firefly-iii](https://github.com/HenriqueRicieri/playwright-firefly-iii)
 
