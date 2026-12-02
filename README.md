@@ -76,10 +76,6 @@ At work: Cypress, JavaScript, SQL Server, Postman, Git, GitLab CI, testing an Ex
 ## Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-beta-umber.vercel.app/api?username=HenriqueRicieri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img src="https://github-readme-stats-beta-umber.vercel.app/api/top-langs/?username=HenriqueRicieri&layout=compact&theme=tokyonight&hide_border=true&hide=zimpl,powershell&size_weight=0.5&count_weight=0.5" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats-ricieri.vercel.app/?user=HenriqueRicieri&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+  <img src="https://github-readme-stats-beta-umber.vercel.app/api?username=HenriqueRicieri&show_icons=true&count_private=true&bg_color=111113&border_color=26262b&title_color=efeff1&text_color=a1a1aa&icon_color=d4892a&ring_color=d4892a&border_radius=3" alt="GitHub stats"/>
+  <img src="https://github-readme-stats-beta-umber.vercel.app/api/top-langs/?username=HenriqueRicieri&layout=compact&hide=zimpl,powershell&size_weight=0.5&count_weight=0.5&bg_color=111113&border_color=26262b&title_color=efeff1&text_color=a1a1aa&border_radius=3" alt="Top languages"/>
 </div>
