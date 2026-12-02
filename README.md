@@ -1,6 +1,6 @@
 # Henrique Ricieri
 
-QA Analyst · Test Automation · C#, Python, TypeScript and Cypress
+QA Analyst · Test Automation & Tooling · C#, TypeScript, Python and Cypress
 
 <a href="https://www.linkedin.com/in/henriquericieri"><img src="https://img.shields.io/badge/LinkedIn-in%2Fhenriquericieri-18181b?style=flat-square&labelColor=26262b" alt="LinkedIn"/></a>
 <a href="mailto:henriquericieri.dev@gmail.com"><img src="https://img.shields.io/badge/Email-henriquericieri.dev%40gmail.com-18181b?style=flat-square&labelColor=26262b" alt="Email"/></a>
@@ -11,7 +11,7 @@ I test the financial module of an ERP at **Atak Sistemas** in Maringá, Brazil. 
 
 When a payment flow breaks, I check below the screen: I read what the bank actually returned in the integration log, hit the endpoint from **Postman** to isolate the failure, and query **SQL Server** to confirm that the transaction, the balance and the ledger entries match the business rule.
 
-On the automation side, I configure and maintain **GitLab CI** pipelines (scheduled runs, job grouping, environment and database setup, failure artifacts) and **Cypress** suites covering the ERP as it is rewritten screen by screen from ExtJS to Razor Pages on .NET 8. For each migrated screen I verify it behaves like the screen it replaces and retire the obsolete spec so the suite does not carry dead tests.
+On the automation side, I configure and maintain **GitLab CI** pipelines (scheduled runs, job grouping, environment and database setup, failure artifacts) orchestrating 17 **Cypress** projects and 2,574 active tests across 319 screens as the ERP is rewritten screen by screen from ExtJS to Razor Pages on .NET 8 (roughly 120 migrated screens covered so far). For each migrated screen I verify it behaves like the screen it replaces and retire the obsolete spec so the suite does not carry dead tests.
 
 Before QA I spent a little over a year in support at the same company, reproducing customer-reported defects and isolating the failing business rules. Outside work I build QA tooling in C# and Python, mostly around desktop tools and block-game servers (Hytale Early Access and modded Minecraft).
 
@@ -40,12 +40,6 @@ Automated multiplayer gameplay regression and load testing against a live PaperM
 TypeScript · Playwright · Docker · GitHub Actions
 
 End-to-end, API, and accessibility tests for Firefly III running against a pinned Docker instance. Tests arrange data through the API, act through the UI, and assert the stored result to the cent through the API across Chromium, Firefox, and WebKit. Every API response is checked against a Zod schema, each parallel worker registers its own Firefly user to avoid shared-session flakes, and CI supports on-demand repeat runs.
-
-### [cypress-e2e-saucedemo](https://github.com/HenriqueRicieri/cypress-e2e-saucedemo)
-
-JavaScript · Cypress 15 · GitHub Actions
-
-End-to-end suite for SauceDemo (login, inventory, cart, checkout) using Page Objects, a custom `cy.loginAs()` command, fixtures, and GitHub Actions CI with failure screenshots.
 
 ## Tools
 
