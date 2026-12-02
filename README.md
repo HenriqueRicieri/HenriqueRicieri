@@ -2,8 +2,8 @@
 
 QA Analyst · Test Automation · C#, Python, TypeScript and Cypress
 
-<a href="https://www.linkedin.com/in/henriquericieri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:henriquericieri.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/henriquericieri"><img src="https://img.shields.io/badge/LinkedIn-in%2Fhenriquericieri-18181b?style=flat-square&labelColor=26262b" alt="LinkedIn"/></a>
+<a href="mailto:henriquericieri.dev@gmail.com"><img src="https://img.shields.io/badge/Email-henriquericieri.dev%40gmail.com-18181b?style=flat-square&labelColor=26262b" alt="Email"/></a>
 
 ## About
 
@@ -51,18 +51,18 @@ End-to-end suite for SauceDemo (login, inventory, cart, checkout) using Page Obj
 
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-18181b?style=flat-square)
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-18181b?style=flat-square)
+![Cypress](https://img.shields.io/badge/Cypress-18181b?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-18181b?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-18181b?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-18181b?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-18181b?style=flat-square)
 
 </div>
 
@@ -78,4 +78,5 @@ At work: Cypress, JavaScript, SQL Server, Postman, Git, GitLab CI, testing an Ex
 <div align="center">
   <img src="https://github-readme-stats-beta-umber.vercel.app/api?username=HenriqueRicieri&show_icons=true&count_private=true&bg_color=111113&border_color=26262b&title_color=efeff1&text_color=a1a1aa&icon_color=d4892a&ring_color=d4892a&border_radius=3" alt="GitHub stats"/>
   <img src="https://github-readme-stats-beta-umber.vercel.app/api/top-langs/?username=HenriqueRicieri&layout=compact&hide=zimpl,powershell&size_weight=0.5&count_weight=0.5&bg_color=111113&border_color=26262b&title_color=efeff1&text_color=a1a1aa&border_radius=3" alt="Top languages"/>
+  <img src="https://github-readme-streak-stats-ricieri.vercel.app/?user=HenriqueRicieri&theme=dark&background=111113&border=26262b&ring=d4892a&fire=d4892a&currStreakNum=efeff1&sideNums=efeff1&currStreakLabel=d4892a&sideLabels=a1a1aa&dates=71717a&stroke=26262b&border_radius=3" alt="GitHub streak"/>
 </div>
