@@ -14,7 +14,7 @@ I test the financial module of an ERP and its multi-tenant cloud platform (**Ata
 - Document requirements, acceptance criteria, and data mappings across UI, SQL tables, and bank payloads, and maintain internal **Claude Code** workflows to trace screens through controllers, services, database tables, and tenant permissions.
 - Built this domain over more than a year in technical support at the same company before moving into QA, reproducing customer-reported defects and isolating failing financial rules.
 
-Outside work I build QA tooling, desktop utilities, and automated test harnesses in C#, TypeScript, and Python.
+Outside work I build QA tooling, desktop utilities, automated test harnesses, and game projects in C#, TypeScript, Python, and Lua, including a cross-platform Android game (Conspiracy Inc.) and local C#/.NET dedicated server bot AI and gameplay systems.
 
 ## Projects
 
@@ -42,6 +42,12 @@ TypeScript · Mineflayer · PaperMC · Docker · GitHub Actions
 
 Automated multiplayer gameplay regression and load testing against a live PaperMC 1.21.4 server in Docker. Resets a deterministic sky arena over RCON and connects simulated players across 7 checks (roster sync, chat broadcast, block placement/digging chunk sync, teleport and disconnect/reconnect state persistence, and permission boundaries), backed by a `FAULT_INJECT=permission` negative CI gate proving the suite fails on real regressions, plus an 8-bot and 40-NPC stress test sampling real `/tps` and `/mspt` metrics in CI.
 
+### [Conspiracy Inc.](https://github.com/HenriqueRicieri/conspiracy-inc-releases)
+
+TypeScript · Three.js · Capacitor 8 (Android) · Vitest · Cloudflare Workers
+
+Cross-platform mobile and web game heading to Google Play, with 15 signed Android release builds up to `v1.10.0` (Android 16 ready). Features localization across 6 languages (EN, PT-BR, ES, FR, DE, IT), virtual currency/shop economy, card-album collection, rewarded ads (AdMob), Google Play Billing with server-side receipt verification on Cloudflare Workers, cloud-save sync, and 3 graphics/battery quality tiers. Backed by 650+ automated Vitest tests covering gameplay simulation, economy balance, ad and purchase flows, localization, and adversarial persistence recovery.
+
 ## Tools
 
 <div align="center">
@@ -61,7 +67,7 @@ Automated multiplayer gameplay regression and load testing against a live PaperM
 
 </div>
 
-At work: Cypress, Playwright, TypeScript, JavaScript, SQL Server, Postman, Git, GitLab CI, testing an ExtJS front end and Razor Pages on .NET 8. Own projects: C#, .NET 10, Avalonia UI, xUnit, Python, Mineflayer, Docker, and GitHub Actions.
+At work: Cypress, Playwright, TypeScript, JavaScript, SQL Server, Postman, Git, GitLab CI, testing an ExtJS front end and Razor Pages on .NET 8. Own projects: C#, .NET 10, Avalonia UI, xUnit, Vitest, Capacitor (Android), Python, Lua, Mineflayer, Docker, and GitHub Actions.
 
 ## Background
 
