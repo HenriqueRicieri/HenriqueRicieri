@@ -72,7 +72,7 @@ At work: Cypress, Playwright, TypeScript, JavaScript, SQL Server, Postman, Git, 
 ## Background
 
 - Undergraduate degree in Systems Analysis and Development, UniCesumar (2022 to 2024)
-- English at C1 level, certified by the Michigan English Test (MET)
+- English at C2 level, certified by Cambridge C2 Proficiency (CPE, Grade B, score 216/230)
 - Based in Brazil (UTC-3), available for US and European remote overlap
 
 ## Stats
